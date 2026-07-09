@@ -53,40 +53,84 @@ export function SiteHeader() {
 
 export function SiteFooter() {
   return (
-    <footer className="mt-32 border-t border-rule bg-paper-deep/40">
+    <footer className="border-t border-rule bg-paper-deep/40">
       <div className="mx-auto max-w-[1400px] px-6 md:px-10 py-16">
         <div className="grid gap-12 md:grid-cols-12">
           <div className="md:col-span-5">
             <p className="font-serif text-3xl text-ink leading-tight">
               An archive of a lifetime of seeing.
             </p>
-            <p className="mt-4 text-sm text-ink-soft max-w-md leading-relaxed">
-              Kalimpong, in the Eastern Himalayas. Photographs, essays, field notes, and projects accumulated since 1968.
+
+            <p className="mt-4 max-w-md text-sm leading-relaxed text-ink-soft">
+              Kalimpong, in the Eastern Himalayas. Photographs, photo essays, and
+              projects accumulated since 1968.
             </p>
           </div>
+
           <div className="md:col-span-3">
             <p className="eyebrow mb-4">The Archive</p>
+
             <ul className="space-y-2 text-sm">
-              <li><Link to="/photography" className="text-ink hover:underline">Photography</Link></li>
-              <li><Link to="/photo-essays" className="text-ink hover:underline">Photo Essays</Link></li>
-              <li><Link to="/projects" className="text-ink hover:underline">Projects</Link></li>
+              <li>
+                <Link to="/photography" className="text-ink hover:underline">
+                  Photography
+                </Link>
+              </li>
+
+              <li>
+                <Link to="/photo-essays" className="text-ink hover:underline">
+                  Photo Essays
+                </Link>
+              </li>
+
+              <li>
+                <Link to="/projects" className="text-ink hover:underline">
+                  Projects
+                </Link>
+              </li>
             </ul>
           </div>
+
           <div className="md:col-span-2">
             <p className="eyebrow mb-4">Index</p>
+
             <ul className="space-y-2 text-sm">
-              <li><Link to="/archive" className="text-ink hover:underline">Full Archive</Link></li>
-              <li><Link to="/search" className="text-ink hover:underline">Search</Link></li>
+              <li>
+                <Link to="/archive" className="text-ink hover:underline">
+                  Full Archive
+                </Link>
+              </li>
+
+              <li>
+                <Link to="/search" className="text-ink hover:underline">
+                  Search
+                </Link>
+              </li>
             </ul>
           </div>
+
           <div className="md:col-span-2">
             <p className="eyebrow mb-4">About</p>
+
             <ul className="space-y-2 text-sm">
-              <li><Link to="/about" className="text-ink hover:underline">About Praful</Link></li>
-              <li><Link to="/auth" className="text-ink-soft hover:text-ink hover:underline">Editor sign in</Link></li>
+              <li>
+                <Link to="/about" className="text-ink hover:underline">
+                  About Praful
+                </Link>
+              </li>
+
+              <li>
+                <Link
+                  to="/auth"
+                  className="text-ink-soft hover:text-ink hover:underline"
+                >
+                  Editor sign in
+                </Link>
+              </li>
             </ul>
           </div>
         </div>
+
         <div className="mt-16 flex flex-wrap items-baseline justify-between gap-4 border-t border-rule pt-6">
           <p className="eyebrow">Compiled in Kalimpong · MMXXVI</p>
           <p className="eyebrow">An Archive</p>
